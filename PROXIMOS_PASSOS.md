@@ -196,7 +196,7 @@ blocos dela têm no máximo ~360px e não correm esse risco.
      urnas" e "Quando a informação é incompleta") aparecem em português nas
      páginas em inglês e espanhol; ficaram para depois, separado.
 
-## Artigo de 30/11/2026 em Publicações (branch `artigo-contratos-simples-presumido`, 30/11/2026)
+## Artigo de 30/11/2026 em Publicações (branch `artigo-contratos-simples-presumido`, PR #18, 30/11/2026)
 - **Publicado:** "A importância dos contratos de prestação de serviços para
   empresas do Simples Nacional e do Lucro Presumido", categoria "Tributário e
   societário" (en "Tax and corporate law", es "Tributario y societario").
@@ -242,5 +242,5 @@ blocos dela têm no máximo ~360px e não correm esse risco.
   1. A Issue do robô para este artigo ainda não existia ao abrir o PR (o
      robô de 30/11 ainda não tinha rodado). Quando aparecer, acrescentar
      "Closes #<número>" à descrição do PR.
-  2. Conferir a prévia do Azure e fazer o merge (fica com a responsável pelo
+  2. Conferir a prévia do Azure (link na descrição do PR #18) e fazer o merge (fica com a responsável pelo
      site; não fazer o merge pelo Claude).
