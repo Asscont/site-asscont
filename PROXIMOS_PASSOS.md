@@ -195,3 +195,52 @@ blocos dela têm no máximo ~360px e não correm esse risco.
   2. Os quatro artigos sem tradução (Reforma Tributária, IFRS 18, "Depois das
      urnas" e "Quando a informação é incompleta") aparecem em português nas
      páginas em inglês e espanhol; ficaram para depois, separado.
+
+## Artigo de 30/11/2026 em Publicações (branch `artigo-contratos-simples-presumido`, 30/11/2026)
+- **Publicado:** "A importância dos contratos de prestação de serviços para
+  empresas do Simples Nacional e do Lucro Presumido", categoria "Tributário e
+  societário" (en "Tax and corporate law", es "Tributario y societario").
+  Endereço igual nos três idiomas:
+  `/publicacoes/contratos-prestacao-servicos-simples-presumido` (e `/en/...`,
+  `/es/...`). Antes de incluir, conferido pelo título e pelo slug: não existia
+  em Publicações.
+- **Onde:**
+  - `frontend/src/data/publicacoes.ts`: entrada no topo (mais recente). Texto
+    em português sem alteração de conteúdo: seções 1 a 6 e "Conclusão" como
+    `## `, subtítulos em negrito como `### `, listas como `- `, assinatura
+    final como parágrafo. O cabeçalho do LinkedIn (nome da página, seguidores
+    e data) não entra no texto, como no 6x1.
+  - `resumo` (cartão): começo do 1º parágrafo cortado com "...", no tamanho
+    dos outros cartões (~160 caracteres); o leitor abre o texto com ele em
+    destaque.
+  - `frontend/src/i18n/textos/en.ts` e `es.ts`: traduções em `blog.artigos`.
+    Na "Fundamentação legal", nomes das leis, números dos artigos ("Art. 104",
+    "Arts. 421 e 422", "Art. 149, VII" etc.) e "ITG 2000 (R1)" ficaram em
+    português, sem alteração; só a explicação ao lado foi traduzida. A
+    "Lei nº 15.270/2025", citada no item 2, também ficou como no original.
+  - Capa: `frontend/src/assets/publicacaoContratosSimplesPresumido.webp`,
+    1280×720, a mesma nos três idiomas (texto da arte em português).
+- **Decisões de 30/11/2026:**
+  1. **Segundo nível de subtítulo no leitor (aprovado):** `TelaBlog.tsx`
+     passou a ler `### ` como subtítulo menor (`<h3>`, em negrito), dentro de
+     uma seção; estilo em `TelaBlog.css` (`.tblog-article-card h3`). Nenhum
+     artigo anterior usa `### `, então eles saem iguais. Em 19/11 o leitor
+     não tinha esse nível (ver a seção dos artigos de 19/11); daqui em diante,
+     subtítulos em negrito dentro de uma seção usam `### `.
+  2. **Capa:** a imagem enviada no chat (a mesma capa do post), sem esperar a
+     Issue nem baixar do LinkedIn. Já vinha em 1280×720; só foi convertida
+     para .webp, sem corte.
+  3. **Issue:** quando o robô abrir a Issue deste artigo, acrescentar
+     "Closes #<número>" à descrição do PR. Não fechar a Issue à mão.
+- **Conferido:** `npm run lint` (só o aviso antigo de `download_assets.js`),
+  `npm run build` (63 páginas: o artigo nos 3 idiomas, no sitemap) e, no
+  navegador, a página nos três idiomas (7 seções, 20 subtítulos em negrito,
+  37 itens de lista, capa e destaque) e a listagem de Publicações (o artigo
+  em primeiro). No carrossel da Início, o artigo das holdings sai e continua
+  em Publicações.
+- **Onde paramos / falta:**
+  1. A Issue do robô para este artigo ainda não existia ao abrir o PR (o
+     robô de 30/11 ainda não tinha rodado). Quando aparecer, acrescentar
+     "Closes #<número>" à descrição do PR.
+  2. Conferir a prévia do Azure e fazer o merge (fica com a responsável pelo
+     site; não fazer o merge pelo Claude).

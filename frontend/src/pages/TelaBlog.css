@@ -261,6 +261,14 @@
   line-height: var(--asc-lh-snug);
 }
 
+.tblog-article-card h3 {
+  margin: var(--asc-space-lg) 0 var(--asc-space-sm);
+  color: var(--asc-navy);
+  font-size: var(--asc-fs-lead);
+  font-weight: var(--asc-fw-bold);
+  line-height: var(--asc-lh-snug);
+}
+
 .tblog-article-card ul {
   margin: 0 0 var(--asc-space-lg);
   padding-left: 1.25rem;

@@ -32,7 +32,8 @@ function comLinks(texto: string): ReactNode {
 }
 
 /* Monta o corpo do artigo a partir do texto: parágrafos separados por linha
-   em branco, "## " para subtítulo, "- " para itens de lista e
+   em branco, "## " para subtítulo, "### " para subtítulo menor (em negrito,
+   dentro de uma seção), "- " para itens de lista e
    [texto](https://endereço) para link em parágrafos e itens de lista. */
 function CorpoArtigo({ texto, lead }: { texto: string; lead?: boolean }) {
   return (
@@ -41,6 +42,7 @@ function CorpoArtigo({ texto, lead }: { texto: string; lead?: boolean }) {
         const limpo = bloco.trim();
         if (!limpo) return null;
         if (limpo.startsWith('## ')) return <h2 key={i}>{limpo.slice(3)}</h2>;
+        if (limpo.startsWith('### ')) return <h3 key={i}>{limpo.slice(4)}</h3>;
         const linhas = limpo.split('\n');
         if (linhas.every((linha) => linha.startsWith('- '))) {
           return (
