@@ -244,3 +244,30 @@ blocos dela têm no máximo ~360px e não correm esse risco.
      "Closes #<número>" à descrição do PR.
   2. Conferir a prévia do Azure (link na descrição do PR #18) e fazer o merge (fica com a responsável pelo
      site; não fazer o merge pelo Claude).
+
+## Artigo de 03/12/2026 em Publicações (branch `artigo-caso-kitchens`, 04/12/2026, Issue #20)
+- **Publicado:** "O caso Kitchens e os desafios do setor de móveis planejados:
+  vender muito não significa ganhar dinheiro", categoria "Gestão empresarial"
+  (en "Business management", es "Gestión empresarial"). Endereço igual nos
+  três idiomas: `/publicacoes/caso-kitchens-moveis-planejados` (e `/en/...`,
+  `/es/...`). Antes de incluir, conferido pelo título e pelo slug: não existia
+  em Publicações.
+- **Onde:**
+  - `frontend/src/data/publicacoes.ts`: entrada no topo (mais recente). Texto
+    em português sem alteração de conteúdo: os seis intertítulos como `## `,
+    as duas enumerações (13 custos e 10 mecanismos de controle) como `- `, a
+    pergunta "É possível selecionar um pedido...?" como parágrafo comum e a
+    assinatura final como parágrafos.
+  - `resumo` (cartão): a linha fina do artigo, como nos artigos de 19/11; ela
+    não se repete no texto.
+  - Autor: o padrão não tem campo de autor e o nome não entra no repositório
+    (regra de não ter nomes de pessoas no repositório público).
+  - `frontend/src/i18n/textos/en.ts` e `es.ts`: traduções em `blog.artigos`.
+    "recuperação judicial" explicada entre parênteses na primeira menção; a
+    linha "ASSCONT – Assessoria Contábil e Auditoria" mantida como no original.
+  - Capa: `frontend/src/assets/publicacaoCasoKitchens.webp`, 1280×720, a mesma
+    nos três idiomas (texto da arte em português), convertida da imagem do post.
+- **Onde paramos:** PR com "Closes #20", aguardando a conferência da prévia e
+  o merge.
+- **O que falta:** conferir a prévia nos três idiomas e fazer o merge; a Issue
+  #20 fecha sozinha no merge.
