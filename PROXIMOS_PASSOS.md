@@ -271,3 +271,28 @@ blocos dela têm no máximo ~360px e não correm esse risco.
   o merge.
 - **O que falta:** conferir a prévia nos três idiomas e fazer o merge; a Issue
   #20 fecha sozinha no merge.
+
+## Artigo de 04/12/2026 em Publicações (mesma branch `artigo-caso-kitchens`, 04/12/2026)
+- **Publicado:** "Mineração e terras raras: o Brasil deixará um legado de
+  prosperidade ou apenas um grande buraco?", categoria "Cenário econômico"
+  (en "Economic outlook", es "Panorama económico": primeira tradução dessa
+  categoria; "Depois das urnas" segue sem tradução). Endereço igual nos três
+  idiomas: `/publicacoes/mineracao-terras-raras-legado`. Conferido pelo título
+  e pelo slug: não existia em Publicações.
+- **Onde:**
+  - `frontend/src/data/publicacoes.ts`: entrada no topo. Texto em português sem
+    alteração de conteúdo: os 12 intertítulos como `## ` e as três enumerações
+    (aplicações das terras raras, medidas do pós-mineração e indicadores do
+    legado) como `- `. O cabeçalho do LinkedIn (título repetido, nome da
+    página, seguidores, data e "Por ...") não entra no texto, como nos outros.
+  - `resumo` (cartão): começo do 1º parágrafo cortado com "...", como no
+    artigo de 30/11 (este artigo não tem linha fina).
+  - `en.ts` e `es.ts`: traduções em `blog.artigos`; "Sumário Mineral
+    Brasileiro" citado também no original, entre parênteses.
+  - Capa: `frontend/src/assets/publicacaoMineracaoTerrasRaras.webp`, 752×423
+    (tamanho da imagem recebida, sem ampliar para não perder nitidez). A arte
+    traz o nome do autor escrito nela.
+- **Onde paramos:** no mesmo PR do artigo de 03/12.
+- **O que falta:** se houver a capa em tamanho maior (1280×720), trocar o
+  arquivo mantendo o nome; quando o robô abrir a Issue deste artigo, fechá-la
+  com o link do PR (o artigo já estará publicado).
