@@ -297,7 +297,7 @@ blocos dela têm no máximo ~360px e não correm esse risco.
   arquivo mantendo o nome; quando o robô abrir a Issue deste artigo, fechá-la
   com o link do PR (o artigo já estará publicado).
 
-## Artigo de 07/12/2026 em Publicações (branch `artigo-fraudes-bancarias`, 08/12/2026, Issue #24)
+## Artigo de 07/12/2026 em Publicações (branch `artigo-fraudes-bancarias`, PR #25, 08/12/2026, Issue #24)
 - **Publicado:** "Fraudes bancárias nas empresas: é possível deduzir as perdas do
   Imposto de Renda?", categoria "Tributário e societário" (en "Tax and corporate
   law", es "Tributario y societario"). Endereço igual nos três idiomas:
@@ -331,7 +331,7 @@ blocos dela têm no máximo ~360px e não correm esse risco.
   `npm run build` (72 páginas: o artigo nos 3 idiomas, no sitemap) e, no
   navegador, a página nos três idiomas (9 intertítulos, 17 itens de lista, capa,
   categoria) e a listagem de Publicações (o artigo em primeiro).
-- **Onde paramos:** PR aberto com "Closes #24", aguardando a conferência da
+- **Onde paramos:** PR #25 aberto com "Closes #24", aguardando a conferência da
   prévia. Não fazer o merge pelo Claude.
 - **O que falta:**
   1. Conferir a prévia do Azure nos três idiomas e fazer o merge; a Issue #24
