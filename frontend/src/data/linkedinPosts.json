@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-07T23:37:44.222Z",
+  "atualizadoEm": "2026-12-08T21:46:36.897Z",
   "posts": [
+    {
+      "id": "urn:li:share:7528955958610268160",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7528955958610268160/",
+      "imagem": "/linkedin/7528955958610268160.webp",
+      "largura": 1080,
+      "altura": 1350,
+      "data": "2026-12-08T08:15:10.229Z",
+      "texto": ""
+    },
     {
       "id": "urn:li:share:7528955807372201984",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7528955807372201984/",
@@ -45,15 +54,6 @@
       "altura": 1350,
       "data": "2026-12-03T14:44:11.285Z",
       "texto": "O crescimento das vendas é um importante indicador de desempenho empresarial, mas, quando analisado isoladamente, pode ocultar problemas ..."
-    },
-    {
-      "id": "urn:li:share:7528955006700404736",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7528955006700404736/",
-      "imagem": "/linkedin/7528955006700404736.webp",
-      "largura": 1080,
-      "altura": 1350,
-      "data": "2026-12-03T07:30:20.016Z",
-      "texto": ""
     }
   ]
 }
