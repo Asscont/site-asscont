@@ -296,3 +296,46 @@ blocos dela têm no máximo ~360px e não correm esse risco.
 - **O que falta:** se houver a capa em tamanho maior (1280×720), trocar o
   arquivo mantendo o nome; quando o robô abrir a Issue deste artigo, fechá-la
   com o link do PR (o artigo já estará publicado).
+
+## Artigo de 07/12/2026 em Publicações (branch `artigo-fraudes-bancarias`, PR #25, 08/12/2026, Issue #24)
+- **Publicado:** "Fraudes bancárias nas empresas: é possível deduzir as perdas do
+  Imposto de Renda?", categoria "Tributário e societário" (en "Tax and corporate
+  law", es "Tributario y societario"). Endereço igual nos três idiomas:
+  `/publicacoes/fraudes-bancarias-deducao-imposto-renda` (e `/en/...`,
+  `/es/...`). Antes de incluir, conferido pelo título e pelo slug: não existia
+  em Publicações. Issue do robô: #24 (identificada pela data, 07/12/2026).
+- **Onde:**
+  - `frontend/src/data/publicacoes.ts`: import da capa e entrada no topo (mais
+    recente). Texto em português sem alteração de conteúdo: os 9 intertítulos
+    como `## ` e as três enumerações (exemplo de R$ 500 mil, primeiras
+    providências e práticas de prevenção; 17 itens) como `- `; a frase final sem
+    alteração. Só acréscimos; a estrutura da seção não mudou.
+  - `resumo` (cartão): começo do 1º parágrafo cortado com "...", como nos
+    artigos de 30/11 e 04/12 (este artigo não tem linha fina).
+  - Data: o padrão não tem campo de data e, como nos artigos de 30/11, 03/12 e
+    04/12, ela não entra no texto. Autor: não entra (sem nomes de pessoas no
+    repositório).
+  - `frontend/src/i18n/textos/en.ts` e `es.ts`: traduções em `blog.artigos`
+    (aprovadas em 08/12/2026). Em inglês, "Actual Profit (Lucro Real)" e
+    "Presumed Profit"; em espanhol, "Lucro Real" e "Lucro Presumido" em
+    português, como nos outros artigos. IRPJ e CSLL explicados na primeira
+    menção; MED com o nome original em inglês; CPC 25 com explicação curta;
+    números de leis e decretos como no original.
+  - Capa: `frontend/src/assets/publicacaoFraudesBancarias.webp`, 1280×720, a
+    mesma nos três idiomas (texto da arte em português). O arquivo
+    `capa-fraudes-bancarias.png` não estava em Downloads; usada a imagem enviada
+    no chat (a mesma capa, já em 1280×720), convertida para .webp sem corte.
+- **Efeito na Início:** o carrossel mostra os 3 mais recentes; o artigo do caso
+  Kitchens sai do carrossel (continua em Publicações).
+- **Conferido:** `npm run lint` (só o aviso antigo de `download_assets.js`),
+  `npm run build` (72 páginas: o artigo nos 3 idiomas, no sitemap) e, no
+  navegador, a página nos três idiomas (9 intertítulos, 17 itens de lista, capa,
+  categoria) e a listagem de Publicações (o artigo em primeiro).
+- **Onde paramos:** PR #25 aberto com "Closes #24", aguardando a conferência da
+  prévia. Não fazer o merge pelo Claude.
+- **O que falta:**
+  1. Conferir a prévia do Azure nos três idiomas e fazer o merge; a Issue #24
+     fecha sozinha no merge.
+  2. Issues #19 (artigo de 30/11) e #23 (artigo de 04/12) continuam abertas,
+     embora os artigos já estejam publicados (PRs #18 e #22 sem "Closes"):
+     fechá-las à mão com o link do artigo.
