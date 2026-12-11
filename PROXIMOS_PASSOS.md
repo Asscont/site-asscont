@@ -339,3 +339,70 @@ blocos dela têm no máximo ~360px e não correm esse risco.
   2. Issues #19 (artigo de 30/11) e #23 (artigo de 04/12) continuam abertas,
      embora os artigos já estejam publicados (PRs #18 e #22 sem "Closes"):
      fechá-las à mão com o link do artigo.
+
+## Artigos de 08/12, 10/12 e 11/12/2026 em Publicações (branch `artigos-dez-erp-cbs-maquiavel`, PR #28, 11/12/2026, Issues #26 e #27)
+- **Publicados** (endereço igual nos três idiomas, `/publicacoes/<slug>`, `/en/...`, `/es/...`):
+  1. 11/12: "Entre a sabedoria de Gracián e o realismo de Maquiavel: lições para a
+     gestão dos negócios" (`gracian-maquiavel-licoes-gestao-negocios`), categoria
+     "Gestão empresarial". **Ainda sem Issue do robô** ao abrir o PR.
+  2. 10/12: "Reforma Tributária: a 21 dias da virada do ano, o Senado aprova a
+     alíquota da CBS, mas as incertezas permanecem"
+     (`reforma-tributaria-aliquota-cbs-incertezas`), categoria "Reforma
+     tributária". Issue #27.
+  3. 08/12: "A sua empresa está preparada para o ERP que pretende contratar?"
+     (`empresa-preparada-erp-pretende-contratar`), categoria "Gestão
+     empresarial". Issue #26. O texto veio com o título "ERP: sua empresa está
+     preparada para esse investimento?" (o mesmo da capa); valeu o título do
+     LinkedIn (decisão de 11/12/2026: título igual ao do LinkedIn).
+  Antes de incluir, conferido pelo título e pelo slug: nenhum existia em
+  Publicações. As Issues não trazem o título; a correspondência foi feita
+  abrindo o post de cada uma no LinkedIn.
+- **Onde:**
+  - `frontend/src/data/publicacoes.ts`: imports das capas e as três entradas no
+    topo (C, B, A). Texto em português sem alteração de conteúdo: intertítulos
+    como `## `, os dez critérios do artigo do ERP como `### `, listas como `- `.
+    Só acréscimos; a estrutura da seção não mudou.
+  - `resumo`: ERP e CBS usam a linha fina (como em 19/11 e 03/12). Gracián e
+    Maquiavel não têm linha fina: resumo = começo do 1º parágrafo com "...", e
+    a assinatura "11 de dezembro de 2026 | ASSCONT" vai para o **fim** do texto
+    (com a assinatura no topo, o leitor repetiria o começo do texto). No da CBS,
+    a assinatura "10 de dezembro de 2026 | ASSCONT" é o 1º parágrafo, como em
+    19/11. O do ERP não tem assinatura; a nota final "ASSCONT — Há quase 50
+    anos..." é o último parágrafo.
+  - O artigo da CBS termina no item 3, sem conclusão: é assim no original
+    (confirmado em 11/12/2026).
+  - **Categoria "Reforma tributária" traduzida pela primeira vez:** en "Tax
+    reform", es "Reforma tributaria". O artigo antigo "Reforma Tributária sob
+    revisão" segue sem tradução.
+  - `frontend/src/i18n/textos/en.ts` e `es.ts`: traduções em `blog.artigos`,
+    lidas por inteiro antes do commit. Convenções: "Final remarks" /
+    "Consideraciones finales"; CBS, IBS, TCU, ICMS, ISS, PIS/Cofins, IPI e NCM
+    explicados na 1ª menção; "anterioridade nonagesimal" → "90-day prior-notice
+    principle (anterioridade nonagesimal)" / "principio de anterioridad
+    nonagesimal (90 días)"; "hiato de conformidade" → "compliance gap" /
+    "brecha de cumplimiento"; "split payment" mantido; "virtù" e "fortuna"
+    mantidos; obras: "The Prince" / "El príncipe", "The Art of Worldly Wisdom" /
+    "El arte de la prudencia", título original citado em espanhol ("Oráculo
+    manual y arte de prudencia"); "Diferenciais de alíquotas" com a sigla DIFAL
+    entre parênteses nas traduções.
+  - Capas: `frontend/src/assets/publicacaoErp.webp`, `publicacaoReformaCbs.webp`
+    e `publicacaoMaquiavelGracian.webp`, 1280×720 (os PNGs já vinham nesse
+    tamanho; só convertidos, sem corte). Texto das artes em português; a mesma
+    capa nos três idiomas. A capa do artigo de 11/12 traz outra frase ("A arte
+    de administrar: o que Maquiavel e Gracián nos ensinam sobre liderança").
+- **Efeito na Início:** o carrossel passa a mostrar os três artigos novos;
+  fraudes bancárias, mineração e caso Kitchens saem dele (continuam em
+  Publicações).
+- **Conferido:** `npm run lint` (só o aviso antigo de `download_assets.js`),
+  `npm run build` (81 páginas, os 3 artigos nos 3 idiomas no sitemap) e, no
+  navegador, as 9 páginas (título, categoria, destaque, intertítulos, listas,
+  capa, assinatura sem repetir o texto) e a ordem na listagem.
+- **Onde paramos:** PR #28 aberto com "Closes #26" e "Closes #27", aguardando a
+  conferência da prévia. Não fazer o merge pelo Claude.
+- **O que falta:**
+  1. Quando o robô abrir a Issue do artigo de 11/12, acrescentar
+     "Closes #<número>" à descrição do PR #28 (fica com a responsável pelo site).
+  2. Conferir a prévia do Azure nos três idiomas e fazer o merge; as Issues #26
+     e #27 fecham sozinhas.
+  3. Continuam pendentes da seção anterior: Issues #19 e #23 abertas, com os
+     artigos já publicados (fechar à mão com o link).
