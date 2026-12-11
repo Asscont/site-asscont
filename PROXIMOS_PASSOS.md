@@ -336,9 +336,10 @@ blocos dela têm no máximo ~360px e não correm esse risco.
 - **O que falta:**
   1. Conferir a prévia do Azure nos três idiomas e fazer o merge; a Issue #24
      fecha sozinha no merge.
-  2. Issues #19 (artigo de 30/11) e #23 (artigo de 04/12) continuam abertas,
+  2. ~~Issues #19 (artigo de 30/11) e #23 (artigo de 04/12) continuam abertas,
      embora os artigos já estejam publicados (PRs #18 e #22 sem "Closes"):
-     fechá-las à mão com o link do artigo.
+     fechá-las à mão com o link do artigo.~~ Feito em 11/12/2026 (ver a seção
+     seguinte).
 
 ## Artigos de 08/12, 10/12 e 11/12/2026 em Publicações (branch `artigos-dez-erp-cbs-maquiavel`, PR #28, 11/12/2026, Issues #26 e #27)
 - **Publicados** (endereço igual nos três idiomas, `/publicacoes/<slug>`, `/en/...`, `/es/...`):
@@ -397,12 +398,26 @@ blocos dela têm no máximo ~360px e não correm esse risco.
   `npm run build` (81 páginas, os 3 artigos nos 3 idiomas no sitemap) e, no
   navegador, as 9 páginas (título, categoria, destaque, intertítulos, listas,
   capa, assinatura sem repetir o texto) e a ordem na listagem.
-- **Onde paramos:** PR #28 aberto com "Closes #26" e "Closes #27", aguardando a
-  conferência da prévia. Não fazer o merge pelo Claude.
+- **Prévia do Azure falhou (11/12/2026):** o build do PR #28 passou, mas o
+  Azure recusou publicar a prévia: "This Static Web App already has the maximum
+  number of staging environments". O site está no limite de ambientes de
+  prévia. Provável causa: o PR #17 (`registro-merge-16`), aberto desde 23/11, e
+  prévias de PRs antigos que ficaram no Azure. Para liberar: apagar ambientes
+  antigos no portal do Azure (site-asscont → Ambientes) ou fechar o PR #17.
+  Nada foi alterado no Azure nem no PR #17. Não impede o merge: o site
+  principal é publicado normalmente depois dele.
+- **Issues #19 e #23 fechadas (11/12/2026):** conferido antes, na `main`, que os
+  artigos estão em `publicacoes.ts`, `en.ts` e `es.ts`, e que a data de cada
+  Issue bate com a do artigo. Fechadas como concluídas, com o slug comentado:
+  #19 (30/11) → `contratos-prestacao-servicos-simples-presumido` (PR #18);
+  #23 (04/12) → `mineracao-terras-raras-legado` (PR #22).
+- **Onde paramos:** PR #28 aberto com "Closes #26" e "Closes #27", aguardando o
+  merge (fica com a responsável pelo site; não fazer o merge pelo Claude).
 - **O que falta:**
-  1. Quando o robô abrir a Issue do artigo de 11/12, acrescentar
-     "Closes #<número>" à descrição do PR #28 (fica com a responsável pelo site).
-  2. Conferir a prévia do Azure nos três idiomas e fazer o merge; as Issues #26
-     e #27 fecham sozinhas.
-  3. Continuam pendentes da seção anterior: Issues #19 e #23 abertas, com os
-     artigos já publicados (fechar à mão com o link).
+  1. Fazer o merge do PR #28; as Issues #26 e #27 fecham sozinhas.
+  2. **Issue do artigo de 11/12 (Gracián e Maquiavel):** quando o robô abri-la,
+     ela deve ser fechada à mão, como concluída, com um comentário com o slug
+     `gracian-maquiavel-licoes-gestao-negocios`, porque o artigo é publicado
+     pelo PR #28 (não acrescentar "Closes" ao PR).
+  3. Liberar ambientes de prévia no Azure (ver acima), para os próximos PRs
+     terem prévia.
