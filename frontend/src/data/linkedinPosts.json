@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-14T01:35:00.110Z",
+  "atualizadoEm": "2026-12-15T07:22:51.972Z",
   "posts": [
+    {
+      "id": "urn:li:share:7528956973866864640",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7528956973866864640/",
+      "imagem": "/linkedin/7528956973866864640.webp",
+      "largura": 1080,
+      "altura": 1350,
+      "data": "2026-12-14T09:01:20.127Z",
+      "texto": ""
+    },
     {
       "id": "urn:li:share:7528956621453086720",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7528956621453086720/",
@@ -17,42 +26,6 @@
       "largura": 1080,
       "altura": 1350,
       "data": "2026-12-12T09:00:19.331Z",
-      "texto": ""
-    },
-    {
-      "id": "urn:li:share:7528956843876859905",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7528956843876859905/",
-      "imagem": "/linkedin/7528956843876859905.webp",
-      "largura": 1080,
-      "altura": 1350,
-      "data": "2026-12-11T09:15:04.507Z",
-      "texto": ""
-    },
-    {
-      "id": "urn:li:share:7528956409208655872",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7528956409208655872/",
-      "imagem": "/linkedin/7528956409208655872.webp",
-      "largura": 1080,
-      "altura": 1350,
-      "data": "2026-12-10T08:45:08.317Z",
-      "texto": ""
-    },
-    {
-      "id": "urn:li:share:7528956053120618498",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7528956053120618498/",
-      "imagem": "/linkedin/7528956053120618498.webp",
-      "largura": 1080,
-      "altura": 1350,
-      "data": "2026-12-09T09:15:03.628Z",
-      "texto": ""
-    },
-    {
-      "id": "urn:li:share:7528955958610268160",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7528955958610268160/",
-      "imagem": "/linkedin/7528955958610268160.webp",
-      "largura": 1080,
-      "altura": 1350,
-      "data": "2026-12-08T08:15:10.229Z",
       "texto": ""
     }
   ]
