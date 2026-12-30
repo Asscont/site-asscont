@@ -1,6 +1,15 @@
 {
-  "atualizadoEm": "2026-12-29T17:44:34.345Z",
+  "atualizadoEm": "2026-12-30T22:03:22.366Z",
   "posts": [
+    {
+      "id": "urn:li:share:7538237000206905344",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7538237000206905344/",
+      "imagem": "/linkedin/7538237000206905344.webp",
+      "largura": 1080,
+      "altura": 1349,
+      "data": "2026-12-30T08:00:41.297Z",
+      "texto": ""
+    },
     {
       "id": "urn:li:share:7538236924742918144",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7538236924742918144/",
@@ -45,15 +54,6 @@
       "altura": 1349,
       "data": "2026-12-24T08:15:14.506Z",
       "texto": ""
-    },
-    {
-      "id": "urn:li:share:7541551034872020992",
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7541551034872020992/",
-      "imagem": "/linkedin/7541551034872020992.webp",
-      "largura": 1080,
-      "altura": 1350,
-      "data": "2026-12-23T17:11:22.143Z",
-      "texto": "Encerramos 2026 com gratidão pela confiança de nossos clientes, pela dedicação de nossos profissionais e pelas parcerias que fortalecem n..."
     }
   ]
 }
